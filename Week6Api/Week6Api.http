@@ -1,0 +1,6 @@
+@Week6Api_HostAddress = http://localhost:5150
+
+GET {{Week6Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
